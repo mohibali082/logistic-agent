@@ -1,0 +1,96 @@
+.env
+backend/app/__pycache__/
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+
+# Type checker caches
+.mypy_cache/
+.pyre/
+.pytype/
+.dmypy.json
+dmypy.json
+
+# Linter/formatter caches
+.ruff_cache/
+
+# Virtual environments
+.venv
+.venv*/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+.conda/
+.conda-env/
+
+# dotenv environment files
+.env
+.env.*
+*.env
+.env.local
+.env.development
+.env.test
+.env.production
+.envrc
+
+# Jupyter/IPython
+.ipynb_checkpoints
+profile_default/
+
+# Local databases
+db.sqlite3
+db.sqlite3-journal
+
+# PyInstaller
+*.manifest
+*.spec
+
+# pyenv
+.python-version
+
+# PEP 582
+__pypackages__/
