@@ -77,6 +77,10 @@ venv.bak/
 .env.production
 .envrc
 
+# Allow example env files
+!.env.example
+!env.example
+
 # Jupyter/IPython
 .ipynb_checkpoints
 profile_default/
